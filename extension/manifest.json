@@ -1,0 +1,13 @@
+{
+  "manifest_version": 3,
+  "name": "What's the Catch?",
+  "version": "1.0.0",
+  "description": "Finds up to three catches in pricing, free trial and terms pages, each with the exact sentence that proves it.",
+  "minimum_chrome_version": "116",
+  "permissions": ["activeTab", "contextMenus", "scripting", "sidePanel", "storage"],
+  "host_permissions": ["https://generativelanguage.googleapis.com/*"],
+  "background": { "service_worker": "background.js" },
+  "action": { "default_title": "What's the Catch?" },
+  "side_panel": { "default_path": "panel.html" },
+  "icons": { "16": "icons/16.png", "48": "icons/48.png", "128": "icons/128.png" }
+}

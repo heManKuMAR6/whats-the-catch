@@ -1,0 +1,11 @@
+{
+  "name": "whats-the-catch",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "engines": { "node": ">=22.9" },
+  "scripts": {
+    "test": "node --test",
+    "eval": "node --env-file-if-exists=.env eval/run.js"
+  }
+}

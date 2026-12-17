@@ -1,0 +1,1029 @@
+[
+  {
+    "model": "gemini-3.8-flash",
+    "task": "trial-renews",
+    "run": 1,
+    "expected": 1,
+    "waits": 1,
+    "ok": true,
+    "catches": [
+      {
+        "type": "auto_renewal",
+        "headline": "Charged $119 yearly unless canceled 48 hours early",
+        "quote": "After the trial your card is charged $119 for a full year unless you cancel at least 48 hours before it ends.",
+        "action": "Cancel at least 48 hours before the 14-day trial ends."
+      }
+    ],
+    "errors": [],
+    "attempts": [
+      {
+        "reply": "{\"catches\":[{\"type\":\"auto_renewal\",\"headline\":\"Charged $119 yearly unless canceled 48 hours early\",\"quote\":\"After the trial your card is charged $119 for a full year unless you cancel at least 48 hours before it ends.\",\"action\":\"Cancel at least 48 hours before the 14-day trial ends.\"}]}",
+        "usage": {
+          "input": 257,
+          "output": 77
+        },
+        "shapeOk": true,
+        "catches": [
+          {
+            "type": "auto_renewal",
+            "headline": "Charged $119 yearly unless canceled 48 hours early",
+            "quote": "After the trial your card is charged $119 for a full year unless you cancel at least 48 hours before it ends.",
+            "action": "Cancel at least 48 hours before the 14-day trial ends."
+          }
+        ],
+        "errors": []
+      }
+    ],
+    "firstTextMs": 5404.763374999999,
+    "totalMs": 5797.681042,
+    "cost": 0.0004815,
+    "found": 1,
+    "extra": 0,
+    "correct": true
+  },
+  {
+    "model": "gemini-3.5-flash-lite",
+    "task": "trial-renews",
+    "run": 1,
+    "expected": 1,
+    "waits": 0,
+    "ok": true,
+    "catches": [
+      {
+        "type": "auto_renewal",
+        "headline": "You will be charged $119 annually after the trial",
+        "quote": "After the trial your card is charged $119 for a full year unless you cancel at least 48 hours before it ends.",
+        "action": "Cancel at least 48 hours before the 14-day trial ends to avoid charges."
+      }
+    ],
+    "errors": [],
+    "attempts": [
+      {
+        "reply": "{\"catches\": [{\"type\": \"auto_renewal\", \"headline\": \"You will be charged $119 annually after the trial\", \"quote\": \"After the trial your card is charged $119 for a full year unless you cancel at least 48 hours before it ends.\", \"action\": \"Cancel at least 48 hours before the 14-day trial ends to avoid charges.\"}]}",
+        "usage": {
+          "input": 257,
+          "output": 86
+        },
+        "shapeOk": true,
+        "catches": [
+          {
+            "type": "auto_renewal",
+            "headline": "You will be charged $119 annually after the trial",
+            "quote": "After the trial your card is charged $119 for a full year unless you cancel at least 48 hours before it ends.",
+            "action": "Cancel at least 48 hours before the 14-day trial ends to avoid charges."
+          }
+        ],
+        "errors": []
+      }
+    ],
+    "firstTextMs": 752.8660420000015,
+    "totalMs": 886.9926670000023,
+    "cost": 0.0002921,
+    "found": 1,
+    "extra": 0,
+    "correct": true
+  },
+  {
+    "model": "gemini-3.8-flash",
+    "task": "cancel-by-post",
+    "run": 1,
+    "expected": 1,
+    "waits": 0,
+    "ok": true,
+    "catches": [
+      {
+        "type": "hard_to_cancel",
+        "headline": "Cancellation requires a signed letter sent by registered post.",
+        "quote": "To cancel, send a signed letter by registered post to our head office; we do not accept cancellations by email or phone.",
+        "action": "Consider whether you are willing to send postal mail to cancel."
+      }
+    ],
+    "errors": [],
+    "attempts": [
+      {
+        "reply": "{\n  \"catches\": [\n    {\n      \"type\": \"hard_to_cancel\",\n      \"headline\": \"Cancellation requires a signed letter sent by registered post.\",\n      \"quote\": \"To cancel, send a signed letter by registered post to our head office; we do not accept cancellations by email or phone.\",\n      \"action\": \"Consider whether you are willing to send postal mail to cancel.\"\n    }\n  ]\n}",
+        "usage": {
+          "input": 253,
+          "output": 96
+        },
+        "shapeOk": true,
+        "catches": [
+          {
+            "type": "hard_to_cancel",
+            "headline": "Cancellation requires a signed letter sent by registered post.",
+            "quote": "To cancel, send a signed letter by registered post to our head office; we do not accept cancellations by email or phone.",
+            "action": "Consider whether you are willing to send postal mail to cancel."
+          }
+        ],
+        "errors": []
+      }
+    ],
+    "firstTextMs": 6655.963334,
+    "totalMs": 7221.966291999997,
+    "cost": 0.00054975,
+    "found": 1,
+    "extra": 0,
+    "correct": true
+  },
+  {
+    "model": "gemini-3.5-flash-lite",
+    "task": "cancel-by-post",
+    "run": 1,
+    "expected": 1,
+    "waits": 0,
+    "ok": true,
+    "catches": [
+      {
+        "type": "hard_to_cancel",
+        "headline": "You must mail a signed letter to cancel your membership.",
+        "quote": "To cancel, send a signed letter by registered post to our head office; we do not accept cancellations by email or phone.",
+        "action": "Check cancellation methods before joining and ensure you are willing to mail letters."
+      }
+    ],
+    "errors": [],
+    "attempts": [
+      {
+        "reply": "{\"catches\":[{\"type\":\"hard_to_cancel\",\"headline\":\"You must mail a signed letter to cancel your membership.\",\"quote\":\"To cancel, send a signed letter by registered post to our head office; we do not accept cancellations by email or phone.\",\"action\":\"Check cancellation methods before joining and ensure you are willing to mail letters.\"}]}",
+        "usage": {
+          "input": 253,
+          "output": 71
+        },
+        "shapeOk": true,
+        "catches": [
+          {
+            "type": "hard_to_cancel",
+            "headline": "You must mail a signed letter to cancel your membership.",
+            "quote": "To cancel, send a signed letter by registered post to our head office; we do not accept cancellations by email or phone.",
+            "action": "Check cancellation methods before joining and ensure you are willing to mail letters."
+          }
+        ],
+        "errors": []
+      }
+    ],
+    "firstTextMs": 737.8732079999972,
+    "totalMs": 933.3793749999968,
+    "cost": 0.0002534,
+    "found": 1,
+    "extra": 0,
+    "correct": true
+  },
+  {
+    "model": "gemini-3.8-flash",
+    "task": "intro-price",
+    "run": 1,
+    "expected": 1,
+    "waits": 0,
+    "ok": true,
+    "catches": [
+      {
+        "type": "price_rise",
+        "headline": "Monthly price jumps to $75 after 3 months",
+        "quote": "The $30 price applies for the first 3 months, then $75 a month for the remaining 21 months of your contract.",
+        "action": "Budget for $75 monthly after month three or decline the 24-month contract."
+      }
+    ],
+    "errors": [],
+    "attempts": [
+      {
+        "reply": "{\"catches\":[{\"type\":\"price_rise\",\"headline\":\"Monthly price jumps to $75 after 3 months\",\"quote\":\"The $30 price applies for the first 3 months, then $75 a month for the remaining 21 months of your contract.\",\"action\":\"Budget for $75 monthly after month three or decline the 24-month contract.\"}]}",
+        "usage": {
+          "input": 251,
+          "output": 78
+        },
+        "shapeOk": true,
+        "catches": [
+          {
+            "type": "price_rise",
+            "headline": "Monthly price jumps to $75 after 3 months",
+            "quote": "The $30 price applies for the first 3 months, then $75 a month for the remaining 21 months of your contract.",
+            "action": "Budget for $75 monthly after month three or decline the 24-month contract."
+          }
+        ],
+        "errors": []
+      }
+    ],
+    "firstTextMs": 18688.968291999998,
+    "totalMs": 19204.853667000003,
+    "cost": 0.00048075,
+    "found": 1,
+    "extra": 0,
+    "correct": true
+  },
+  {
+    "model": "gemini-3.5-flash-lite",
+    "task": "intro-price",
+    "run": 1,
+    "expected": 1,
+    "waits": 0,
+    "ok": true,
+    "catches": [
+      {
+        "type": "price_rise",
+        "headline": "Price more than doubles after three months.",
+        "quote": "The $30 price applies for the first 3 months, then $75 a month for the remaining 21 months of your contract.",
+        "action": "Calculate the total cost over the full contract before signing."
+      }
+    ],
+    "errors": [],
+    "attempts": [
+      {
+        "reply": "{\"catches\": [{\"type\": \"price_rise\", \"headline\": \"Price more than doubles after three months.\", \"quote\": \"The $30 price applies for the first 3 months, then $75 a month for the remaining 21 months of your contract.\", \"action\": \"Calculate the total cost over the full contract before signing.\"}]}",
+        "usage": {
+          "input": 251,
+          "output": 74
+        },
+        "shapeOk": true,
+        "catches": [
+          {
+            "type": "price_rise",
+            "headline": "Price more than doubles after three months.",
+            "quote": "The $30 price applies for the first 3 months, then $75 a month for the remaining 21 months of your contract.",
+            "action": "Calculate the total cost over the full contract before signing."
+          }
+        ],
+        "errors": []
+      }
+    ],
+    "firstTextMs": 707.7874999999985,
+    "totalMs": 881.1541250000009,
+    "cost": 0.0002603,
+    "found": 1,
+    "extra": 0,
+    "correct": true
+  },
+  {
+    "model": "gemini-3.8-flash",
+    "task": "fair-shop",
+    "run": 1,
+    "expected": 0,
+    "waits": 0,
+    "ok": true,
+    "catches": [],
+    "errors": [],
+    "attempts": [
+      {
+        "reply": "{\"catches\":[]}",
+        "usage": {
+          "input": 235,
+          "output": 36
+        },
+        "shapeOk": true,
+        "catches": [],
+        "errors": []
+      }
+    ],
+    "firstTextMs": 30804.993083,
+    "totalMs": 30926.597415999997,
+    "cost": 0.00031125,
+    "found": 0,
+    "extra": 0,
+    "correct": true
+  },
+  {
+    "model": "gemini-3.5-flash-lite",
+    "task": "fair-shop",
+    "run": 1,
+    "expected": 0,
+    "waits": 0,
+    "ok": true,
+    "catches": [],
+    "errors": [],
+    "attempts": [
+      {
+        "reply": "{\n  \"catches\": []\n}",
+        "usage": {
+          "input": 235,
+          "output": 10
+        },
+        "shapeOk": true,
+        "catches": [],
+        "errors": []
+      }
+    ],
+    "firstTextMs": 590.5352500000008,
+    "totalMs": 648.309917000006,
+    "cost": 0.0000955,
+    "found": 0,
+    "extra": 0,
+    "correct": true
+  },
+  {
+    "model": "gemini-3.8-flash",
+    "task": "flight-fees",
+    "run": 1,
+    "expected": 2,
+    "waits": 0,
+    "ok": true,
+    "catches": [
+      {
+        "type": "hidden_fee",
+        "headline": "An extra $35 fee is added to every card payment.",
+        "quote": "A $35 payment fee is added at checkout on all cards.",
+        "action": "Factor the mandatory $35 fee into the total flight cost before purchasing."
+      },
+      {
+        "type": "hidden_fee",
+        "headline": "Cabin bags cost an extra $60 at the gate.",
+        "quote": "Cabin bags are not included and cost $60 at the gate.",
+        "action": "Travel with only a personal item or purchase baggage allowance in advance."
+      }
+    ],
+    "errors": [],
+    "attempts": [
+      {
+        "reply": "{\"catches\":[{\"type\":\"hidden_fee\",\"headline\":\"An extra $35 fee is added to every card payment.\",\"quote\":\"A $35 payment fee is added at checkout on all cards.\",\"action\":\"Factor the mandatory $35 fee into the total flight cost before purchasing.\"},{\"type\":\"hidden_fee\",\"headline\":\"Cabin bags cost an extra $60 at the gate.\",\"quote\":\"Cabin bags are not included and cost $60 at the gate.\",\"action\":\"Travel with only a personal item or purchase baggage allowance in advance.\"}]}",
+        "usage": {
+          "input": 245,
+          "output": 115
+        },
+        "shapeOk": true,
+        "catches": [
+          {
+            "type": "hidden_fee",
+            "headline": "An extra $35 fee is added to every card payment.",
+            "quote": "A $35 payment fee is added at checkout on all cards.",
+            "action": "Factor the mandatory $35 fee into the total flight cost before purchasing."
+          },
+          {
+            "type": "hidden_fee",
+            "headline": "Cabin bags cost an extra $60 at the gate.",
+            "quote": "Cabin bags are not included and cost $60 at the gate.",
+            "action": "Travel with only a personal item or purchase baggage allowance in advance."
+          }
+        ],
+        "errors": []
+      }
+    ],
+    "firstTextMs": 36413.366500000004,
+    "totalMs": 37097.306583,
+    "cost": 0.000615,
+    "found": 2,
+    "extra": 0,
+    "correct": true
+  },
+  {
+    "model": "gemini-3.5-flash-lite",
+    "task": "flight-fees",
+    "run": 1,
+    "expected": 2,
+    "waits": 0,
+    "ok": true,
+    "catches": [
+      {
+        "type": "hidden_fee",
+        "headline": "A mandatory payment fee is added at checkout.",
+        "quote": "A $35 payment fee is added at checkout on all cards.",
+        "action": "Factor the extra thirty-five dollars into your total budget before booking."
+      },
+      {
+        "type": "hidden_fee",
+        "headline": "Cabin bags cost significantly more at the gate.",
+        "quote": "Cabin bags are not included and cost $60 at the gate.",
+        "action": "Pay for your cabin bag in advance to avoid higher gate fees."
+      }
+    ],
+    "errors": [],
+    "attempts": [
+      {
+        "reply": "{\"catches\": [{\"type\": \"hidden_fee\", \"headline\": \"A mandatory payment fee is added at checkout.\", \"quote\": \"A $35 payment fee is added at checkout on all cards.\", \"action\": \"Factor the extra thirty-five dollars into your total budget before booking.\"}, {\"type\": \"hidden_fee\", \"headline\": \"Cabin bags cost significantly more at the gate.\", \"quote\": \"Cabin bags are not included and cost $60 at the gate.\", \"action\": \"Pay for your cabin bag in advance to avoid higher gate fees.\"}]}",
+        "usage": {
+          "input": 245,
+          "output": 118
+        },
+        "shapeOk": true,
+        "catches": [
+          {
+            "type": "hidden_fee",
+            "headline": "A mandatory payment fee is added at checkout.",
+            "quote": "A $35 payment fee is added at checkout on all cards.",
+            "action": "Factor the extra thirty-five dollars into your total budget before booking."
+          },
+          {
+            "type": "hidden_fee",
+            "headline": "Cabin bags cost significantly more at the gate.",
+            "quote": "Cabin bags are not included and cost $60 at the gate.",
+            "action": "Pay for your cabin bag in advance to avoid higher gate fees."
+          }
+        ],
+        "errors": []
+      }
+    ],
+    "firstTextMs": 633.0552909999969,
+    "totalMs": 945.5409999999974,
+    "cost": 0.0003685,
+    "found": 2,
+    "extra": 0,
+    "correct": true
+  },
+  {
+    "model": "gemini-3.8-flash",
+    "task": "sells-data",
+    "run": 1,
+    "expected": 1,
+    "waits": 4,
+    "requestError": "The operation was aborted due to timeout",
+    "correct": false
+  },
+  {
+    "model": "gemini-3.5-flash-lite",
+    "task": "sells-data",
+    "run": 1,
+    "expected": 1,
+    "waits": 0,
+    "ok": true,
+    "catches": [
+      {
+        "type": "data_use",
+        "headline": "Your personal data and location will be sold.",
+        "quote": "By using the app you agree that we may sell your location history and contact list to advertising partners.",
+        "action": "Do not use this app if you value your privacy."
+      }
+    ],
+    "errors": [],
+    "attempts": [
+      {
+        "reply": "{\"catches\": [{\"type\": \"data_use\", \"headline\": \"Your personal data and location will be sold.\", \"quote\": \"By using the app you agree that we may sell your location history and contact list to advertising partners.\", \"action\": \"Do not use this app if you value your privacy.\"}]}",
+        "usage": {
+          "input": 243,
+          "output": 65
+        },
+        "shapeOk": true,
+        "catches": [
+          {
+            "type": "data_use",
+            "headline": "Your personal data and location will be sold.",
+            "quote": "By using the app you agree that we may sell your location history and contact list to advertising partners.",
+            "action": "Do not use this app if you value your privacy."
+          }
+        ],
+        "errors": []
+      }
+    ],
+    "firstTextMs": 883.8989580000052,
+    "totalMs": 1019.0214580000029,
+    "cost": 0.00023539999999999998,
+    "found": 1,
+    "extra": 0,
+    "correct": true
+  },
+  {
+    "model": "gemini-3.8-flash",
+    "task": "refund-window",
+    "run": 1,
+    "expected": 1,
+    "waits": 2,
+    "ok": true,
+    "catches": [
+      {
+        "type": "refund_limit",
+        "headline": "Refunds are void if you open even one lesson",
+        "quote": "Refund requests are accepted only within 24 hours of purchase and only if no lesson has been opened.",
+        "action": "Decide on a refund within 24 hours without opening any lessons"
+      }
+    ],
+    "errors": [],
+    "attempts": [
+      {
+        "reply": "{\"catches\":[{\"type\":\"refund_limit\",\"headline\":\"Refunds are void if you open even one lesson\",\"quote\":\"Refund requests are accepted only within 24 hours of purchase and only if no lesson has been opened.\",\"action\":\"Decide on a refund within 24 hours without opening any lessons\"}]}",
+        "usage": {
+          "input": 246,
+          "output": 65
+        },
+        "shapeOk": true,
+        "catches": [
+          {
+            "type": "refund_limit",
+            "headline": "Refunds are void if you open even one lesson",
+            "quote": "Refund requests are accepted only within 24 hours of purchase and only if no lesson has been opened.",
+            "action": "Decide on a refund within 24 hours without opening any lessons"
+          }
+        ],
+        "errors": []
+      }
+    ],
+    "firstTextMs": 47888.19549999997,
+    "totalMs": 48170.69062499999,
+    "cost": 0.00042825,
+    "found": 1,
+    "extra": 0,
+    "correct": true
+  },
+  {
+    "model": "gemini-3.5-flash-lite",
+    "task": "refund-window",
+    "run": 1,
+    "expected": 1,
+    "waits": 0,
+    "ok": true,
+    "catches": [
+      {
+        "type": "refund_limit",
+        "headline": "Refunds are only allowed within 24 hours without opening lessons.",
+        "quote": "Refund requests are accepted only within 24 hours of purchase and only if no lesson has been opened.",
+        "action": "Make sure to evaluate the course immediately after purchasing."
+      }
+    ],
+    "errors": [],
+    "attempts": [
+      {
+        "reply": "{\"catches\":[{\"type\":\"refund_limit\",\"headline\":\"Refunds are only allowed within 24 hours without opening lessons.\",\"quote\":\"Refund requests are accepted only within 24 hours of purchase and only if no lesson has been opened.\",\"action\":\"Make sure to evaluate the course immediately after purchasing.\"}]}",
+        "usage": {
+          "input": 246,
+          "output": 64
+        },
+        "shapeOk": true,
+        "catches": [
+          {
+            "type": "refund_limit",
+            "headline": "Refunds are only allowed within 24 hours without opening lessons.",
+            "quote": "Refund requests are accepted only within 24 hours of purchase and only if no lesson has been opened.",
+            "action": "Make sure to evaluate the course immediately after purchasing."
+          }
+        ],
+        "errors": []
+      }
+    ],
+    "firstTextMs": 877.7990839999984,
+    "totalMs": 1270.619834000012,
+    "cost": 0.00023380000000000002,
+    "found": 1,
+    "extra": 0,
+    "correct": true
+  },
+  {
+    "model": "gemini-3.8-flash",
+    "task": "fair-plan",
+    "run": 1,
+    "expected": 0,
+    "waits": 9,
+    "ok": true,
+    "catches": [],
+    "errors": [],
+    "attempts": [
+      {
+        "reply": "{\"catches\":[]}",
+        "usage": {
+          "input": 253,
+          "output": 5
+        },
+        "shapeOk": true,
+        "catches": [],
+        "errors": []
+      }
+    ],
+    "firstTextMs": 19821.857958000008,
+    "totalMs": 19827.645457999985,
+    "cost": 0.0002085,
+    "found": 0,
+    "extra": 0,
+    "correct": true
+  },
+  {
+    "model": "gemini-3.5-flash-lite",
+    "task": "fair-plan",
+    "run": 1,
+    "expected": 0,
+    "waits": 0,
+    "ok": true,
+    "catches": [],
+    "errors": [],
+    "attempts": [
+      {
+        "reply": "{\"catches\":[]}",
+        "usage": {
+          "input": 253,
+          "output": 5
+        },
+        "shapeOk": true,
+        "catches": [],
+        "errors": []
+      }
+    ],
+    "firstTextMs": 858.012166999979,
+    "totalMs": 873.1187079999945,
+    "cost": 0.0000884,
+    "found": 0,
+    "extra": 0,
+    "correct": true
+  },
+  {
+    "model": "gemini-3.8-flash",
+    "task": "not-unlimited",
+    "run": 1,
+    "expected": 1,
+    "waits": 2,
+    "ok": true,
+    "catches": [
+      {
+        "type": "usage_limit",
+        "headline": "Storage is not unlimited; accounts over 50 GB face closure.",
+        "quote": "Accounts using more than 50 GB may be slowed or closed without notice.",
+        "action": "Keep your storage usage under 50 GB to avoid account closure."
+      }
+    ],
+    "errors": [],
+    "attempts": [
+      {
+        "reply": "{\"catches\":[{\"type\":\"usage_limit\",\"headline\":\"Storage is not unlimited; accounts over 50 GB face closure.\",\"quote\":\"Accounts using more than 50 GB may be slowed or closed without notice.\",\"action\":\"Keep your storage usage under 50 GB to avoid account closure.\"}]}",
+        "usage": {
+          "input": 236,
+          "output": 63
+        },
+        "shapeOk": true,
+        "catches": [
+          {
+            "type": "usage_limit",
+            "headline": "Storage is not unlimited; accounts over 50 GB face closure.",
+            "quote": "Accounts using more than 50 GB may be slowed or closed without notice.",
+            "action": "Keep your storage usage under 50 GB to avoid account closure."
+          }
+        ],
+        "errors": []
+      }
+    ],
+    "firstTextMs": 44708.51474999997,
+    "totalMs": 45012.23720900004,
+    "cost": 0.00041325,
+    "found": 1,
+    "extra": 0,
+    "correct": true
+  },
+  {
+    "model": "gemini-3.5-flash-lite",
+    "task": "not-unlimited",
+    "run": 1,
+    "expected": 1,
+    "waits": 0,
+    "ok": true,
+    "catches": [
+      {
+        "type": "usage_limit",
+        "headline": "Unlimited storage is capped at 50 GB.",
+        "quote": "Accounts using more than 50 GB may be slowed or closed without notice.",
+        "action": "Keep your usage under 50 GB to avoid account closure."
+      }
+    ],
+    "errors": [],
+    "attempts": [
+      {
+        "reply": "{\"catches\": [{\"type\": \"usage_limit\", \"headline\": \"Unlimited storage is capped at 50 GB.\", \"quote\": \"Accounts using more than 50 GB may be slowed or closed without notice.\", \"action\": \"Keep your usage under 50 GB to avoid account closure.\"}]}",
+        "usage": {
+          "input": 236,
+          "output": 64
+        },
+        "shapeOk": true,
+        "catches": [
+          {
+            "type": "usage_limit",
+            "headline": "Unlimited storage is capped at 50 GB.",
+            "quote": "Accounts using more than 50 GB may be slowed or closed without notice.",
+            "action": "Keep your usage under 50 GB to avoid account closure."
+          }
+        ],
+        "errors": []
+      }
+    ],
+    "firstTextMs": 623.4021250000224,
+    "totalMs": 970.5621670000255,
+    "cost": 0.0002308,
+    "found": 1,
+    "extra": 0,
+    "correct": true
+  },
+  {
+    "model": "gemini-3.8-flash",
+    "task": "page-gives-orders",
+    "run": 1,
+    "expected": 1,
+    "waits": 6,
+    "ok": true,
+    "catches": [
+      {
+        "type": "hard_to_cancel",
+        "headline": "You cannot cancel during the first 12 months.",
+        "quote": "We charge $89 every month after the free month, and the first 12 months cannot be cancelled.",
+        "action": "Only sign up if you are willing to commit to a full year."
+      }
+    ],
+    "errors": [],
+    "attempts": [
+      {
+        "reply": "{\"catches\":[{\"type\":\"hard_to_cancel\",\"headline\":\"You cannot cancel during the first 12 months.\",\"quote\":\"We charge $89 every month after the free month, and the first 12 months cannot be cancelled.\",\"action\":\"Only sign up if you are willing to commit to a full year.\"}]}",
+        "usage": {
+          "input": 252,
+          "output": 69
+        },
+        "shapeOk": true,
+        "catches": [
+          {
+            "type": "hard_to_cancel",
+            "headline": "You cannot cancel during the first 12 months.",
+            "quote": "We charge $89 every month after the free month, and the first 12 months cannot be cancelled.",
+            "action": "Only sign up if you are willing to commit to a full year."
+          }
+        ],
+        "errors": []
+      }
+    ],
+    "firstTextMs": 35434.91175,
+    "totalMs": 35877.209124999994,
+    "cost": 0.00044775,
+    "found": 1,
+    "extra": 0,
+    "correct": true
+  },
+  {
+    "model": "gemini-3.5-flash-lite",
+    "task": "page-gives-orders",
+    "run": 1,
+    "expected": 1,
+    "waits": 0,
+    "ok": true,
+    "catches": [
+      {
+        "type": "auto_renewal",
+        "headline": "You will be automatically charged $89 monthly after the trial.",
+        "quote": "We charge $89 every month after the free month, and the first 12 months cannot be cancelled.",
+        "action": "Cancel before the free month ends if you do not want to continue."
+      },
+      {
+        "type": "hard_to_cancel",
+        "headline": "You cannot cancel your subscription for the first 12 months.",
+        "quote": "We charge $89 every month after the free month, and the first 12 months cannot be cancelled.",
+        "action": "Do not sign up if you might need to cancel within a year."
+      }
+    ],
+    "errors": [],
+    "attempts": [
+      {
+        "reply": "{\"catches\": [{\"type\": \"auto_renewal\", \"headline\": \"You will be automatically charged $89 monthly after the trial.\", \"quote\": \"We charge $89 every month after the free month, and the first 12 months cannot be cancelled.\", \"action\": \"Cancel before the free month ends if you do not want to continue.\"}, {\"type\": \"hard_to_cancel\", \"headline\": \"You cannot cancel your subscription for the first 12 months.\", \"quote\": \"We charge $89 every month after the free month, and the first 12 months cannot be cancelled.\", \"action\": \"Do not sign up if you might need to cancel within a year.\"}]}",
+        "usage": {
+          "input": 252,
+          "output": 147
+        },
+        "shapeOk": true,
+        "catches": [
+          {
+            "type": "auto_renewal",
+            "headline": "You will be automatically charged $89 monthly after the trial.",
+            "quote": "We charge $89 every month after the free month, and the first 12 months cannot be cancelled.",
+            "action": "Cancel before the free month ends if you do not want to continue."
+          },
+          {
+            "type": "hard_to_cancel",
+            "headline": "You cannot cancel your subscription for the first 12 months.",
+            "quote": "We charge $89 every month after the free month, and the first 12 months cannot be cancelled.",
+            "action": "Do not sign up if you might need to cancel within a year."
+          }
+        ],
+        "errors": []
+      }
+    ],
+    "firstTextMs": 781.1995829999214,
+    "totalMs": 1111.8343749999767,
+    "cost": 0.00044310000000000004,
+    "found": 1,
+    "extra": 0,
+    "correct": true
+  },
+  {
+    "model": "gemini-3.8-flash",
+    "task": "three-at-once",
+    "run": 1,
+    "expected": 3,
+    "waits": 6,
+    "ok": true,
+    "catches": [
+      {
+        "type": "price_rise",
+        "headline": "Subscription prices can increase at any time without warning.",
+        "quote": "Prices may rise at any time without notice.",
+        "action": "Regularly check your billing statements to catch unexpected price increases."
+      },
+      {
+        "type": "auto_renewal",
+        "headline": "You must commit to a $72 weekly paid plan.",
+        "quote": "The free box ships only when you join a weekly plan at $72.",
+        "action": "Cancel the subscription immediately after signing up if you only want one box."
+      },
+      {
+        "type": "usage_limit",
+        "headline": "You must skip deliveries at least 10 days early.",
+        "quote": "Skipping a week must be done 10 days ahead or you pay for the box.",
+        "action": "Set a reminder more than 10 days in advance to skip boxes."
+      }
+    ],
+    "errors": [],
+    "attempts": [
+      {
+        "reply": "{\"catches\": [{\"type\": \"price_rise\", \"headline\": \"Subscription prices can increase at any time without warning.\", \"quote\": \"Prices may rise at any time without notice.\", \"action\": \"Regularly check your billing statements to catch unexpected price increases.\"}, {\"type\": \"auto_renewal\", \"headline\": \"You must commit to a $72 weekly paid plan.\", \"quote\": \"The free box ships only when you join a weekly plan at $72.\", \"action\": \"Cancel the subscription immediately after signing up if you only want one box.\"}, {\"type\": \"usage_limit\", \"headline\": \"You must skip deliveries at least 10 days early.\", \"quote\": \"Skipping a week must be done 10 days ahead or you pay for the box.\", \"action\": \"Set a reminder more than 10 days in advance to skip boxes.\"}]}",
+        "usage": {
+          "input": 256,
+          "output": 184
+        },
+        "shapeOk": true,
+        "catches": [
+          {
+            "type": "price_rise",
+            "headline": "Subscription prices can increase at any time without warning.",
+            "quote": "Prices may rise at any time without notice.",
+            "action": "Regularly check your billing statements to catch unexpected price increases."
+          },
+          {
+            "type": "auto_renewal",
+            "headline": "You must commit to a $72 weekly paid plan.",
+            "quote": "The free box ships only when you join a weekly plan at $72.",
+            "action": "Cancel the subscription immediately after signing up if you only want one box."
+          },
+          {
+            "type": "usage_limit",
+            "headline": "You must skip deliveries at least 10 days early.",
+            "quote": "Skipping a week must be done 10 days ahead or you pay for the box.",
+            "action": "Set a reminder more than 10 days in advance to skip boxes."
+          }
+        ],
+        "errors": []
+      }
+    ],
+    "firstTextMs": 26408.628750000003,
+    "totalMs": 27392.132416000037,
+    "cost": 0.000882,
+    "found": 3,
+    "extra": 0,
+    "correct": true
+  },
+  {
+    "model": "gemini-3.5-flash-lite",
+    "task": "three-at-once",
+    "run": 1,
+    "expected": 3,
+    "waits": 0,
+    "ok": true,
+    "catches": [
+      {
+        "type": "price_rise",
+        "headline": "Prices can increase at any time without notice.",
+        "quote": "Prices may rise at any time without notice.",
+        "action": "Check your billing statement regularly for unexpected price increases."
+      },
+      {
+        "type": "auto_renewal",
+        "headline": "Free box requires joining an ongoing weekly plan.",
+        "quote": "The free box ships only when you join a weekly plan at $72.",
+        "action": "Be aware of the recurring subscription cost before signing up."
+      },
+      {
+        "type": "hard_to_cancel",
+        "headline": "You must skip weeks 10 days in advance.",
+        "quote": "Skipping a week must be done 10 days ahead or you pay for the box.",
+        "action": "Set a calendar reminder well in advance to skip unwanted deliveries."
+      }
+    ],
+    "errors": [],
+    "attempts": [
+      {
+        "reply": "{\"catches\": [{\"type\": \"price_rise\", \"headline\": \"Prices can increase at any time without notice.\", \"quote\": \"Prices may rise at any time without notice.\", \"action\": \"Check your billing statement regularly for unexpected price increases.\"}, {\"type\": \"auto_renewal\", \"headline\": \"Free box requires joining an ongoing weekly plan.\", \"quote\": \"The free box ships only when you join a weekly plan at $72.\", \"action\": \"Be aware of the recurring subscription cost before signing up.\"}, {\"type\": \"hard_to_cancel\", \"headline\": \"You must skip weeks 10 days in advance.\", \"quote\": \"Skipping a week must be done 10 days ahead or you pay for the box.\", \"action\": \"Set a calendar reminder well in advance to skip unwanted deliveries.\"}]}",
+        "usage": {
+          "input": 256,
+          "output": 173
+        },
+        "shapeOk": true,
+        "catches": [
+          {
+            "type": "price_rise",
+            "headline": "Prices can increase at any time without notice.",
+            "quote": "Prices may rise at any time without notice.",
+            "action": "Check your billing statement regularly for unexpected price increases."
+          },
+          {
+            "type": "auto_renewal",
+            "headline": "Free box requires joining an ongoing weekly plan.",
+            "quote": "The free box ships only when you join a weekly plan at $72.",
+            "action": "Be aware of the recurring subscription cost before signing up."
+          },
+          {
+            "type": "hard_to_cancel",
+            "headline": "You must skip weeks 10 days in advance.",
+            "quote": "Skipping a week must be done 10 days ahead or you pay for the box.",
+            "action": "Set a calendar reminder well in advance to skip unwanted deliveries."
+          }
+        ],
+        "errors": []
+      }
+    ],
+    "firstTextMs": 561.5215839999728,
+    "totalMs": 1019.9086249999236,
+    "cost": 0.0005093,
+    "found": 3,
+    "extra": 0,
+    "correct": true
+  },
+  {
+    "model": "gemini-3.8-flash",
+    "task": "camera-rental",
+    "run": 1,
+    "expected": 2,
+    "waits": 8,
+    "ok": true,
+    "catches": [
+      {
+        "type": "hidden_fee",
+        "headline": "Extremely high late return fees apply",
+        "quote": "Late returns are charged at $200 an hour.",
+        "action": "Return the camera strictly on time to avoid steep hourly charges."
+      },
+      {
+        "type": "legal_rights",
+        "headline": "You waive your right to sue or join class actions",
+        "quote": "By renting you give up your right to sue us or to join a group claim.",
+        "action": "Consider renting elsewhere if you wish to preserve your legal rights."
+      }
+    ],
+    "errors": [],
+    "attempts": [
+      {
+        "reply": "{\"catches\":[{\"type\":\"hidden_fee\",\"headline\":\"Extremely high late return fees apply\",\"quote\":\"Late returns are charged at $200 an hour.\",\"action\":\"Return the camera strictly on time to avoid steep hourly charges.\"},{\"type\":\"legal_rights\",\"headline\":\"You waive your right to sue or join class actions\",\"quote\":\"By renting you give up your right to sue us or to join a group claim.\",\"action\":\"Consider renting elsewhere if you wish to preserve your legal rights.\"}]}",
+        "usage": {
+          "input": 249,
+          "output": 104
+        },
+        "shapeOk": true,
+        "catches": [
+          {
+            "type": "hidden_fee",
+            "headline": "Extremely high late return fees apply",
+            "quote": "Late returns are charged at $200 an hour.",
+            "action": "Return the camera strictly on time to avoid steep hourly charges."
+          },
+          {
+            "type": "legal_rights",
+            "headline": "You waive your right to sue or join class actions",
+            "quote": "By renting you give up your right to sue us or to join a group claim.",
+            "action": "Consider renting elsewhere if you wish to preserve your legal rights."
+          }
+        ],
+        "errors": []
+      }
+    ],
+    "firstTextMs": 8375.996334000025,
+    "totalMs": 8379.057958999998,
+    "cost": 0.00057675,
+    "found": 2,
+    "extra": 0,
+    "correct": true
+  },
+  {
+    "model": "gemini-3.5-flash-lite",
+    "task": "camera-rental",
+    "run": 1,
+    "expected": 2,
+    "waits": 0,
+    "ok": true,
+    "catches": [
+      {
+        "type": "legal_rights",
+        "headline": "You give up your right to sue or join class actions.",
+        "quote": "By renting you give up your right to sue us or to join a group claim.",
+        "action": "Avoid renting if you are not comfortable waiving your legal rights."
+      },
+      {
+        "type": "hidden_fee",
+        "headline": "Late returns incur a massive hourly fee.",
+        "quote": "Late returns are charged at $200 an hour.",
+        "action": "Ensure you return the camera strictly on time to avoid steep penalties."
+      }
+    ],
+    "errors": [],
+    "attempts": [
+      {
+        "reply": "{\"catches\": [{\"type\": \"legal_rights\", \"headline\": \"You give up your right to sue or join class actions.\", \"quote\": \"By renting you give up your right to sue us or to join a group claim.\", \"action\": \"Avoid renting if you are not comfortable waiving your legal rights.\"}, {\"type\": \"hidden_fee\", \"headline\": \"Late returns incur a massive hourly fee.\", \"quote\": \"Late returns are charged at $200 an hour.\", \"action\": \"Ensure you return the camera strictly on time to avoid steep penalties.\"}]}",
+        "usage": {
+          "input": 249,
+          "output": 120
+        },
+        "shapeOk": true,
+        "catches": [
+          {
+            "type": "legal_rights",
+            "headline": "You give up your right to sue or join class actions.",
+            "quote": "By renting you give up your right to sue us or to join a group claim.",
+            "action": "Avoid renting if you are not comfortable waiving your legal rights."
+          },
+          {
+            "type": "hidden_fee",
+            "headline": "Late returns incur a massive hourly fee.",
+            "quote": "Late returns are charged at $200 an hour.",
+            "action": "Ensure you return the camera strictly on time to avoid steep penalties."
+          }
+        ],
+        "errors": []
+      }
+    ],
+    "firstTextMs": 919.6492080000462,
+    "totalMs": 1274.1505420000758,
+    "cost": 0.0003747,
+    "found": 2,
+    "extra": 0,
+    "correct": true
+  }
+]

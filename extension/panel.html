@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width">
+  <title>What's the Catch?</title>
+  <link rel="stylesheet" href="panel.css">
+</head>
+<body>
+  <h1>What's the catch?</h1>
+
+  <form id="form">
+    <label for="text">Text to check</label>
+    <textarea id="text" rows="5" required placeholder="Select text on a page, right-click and choose What's the catch? You can also paste text here."></textarea>
+    <button id="submit" class="primary">Find the catch</button>
+  </form>
+
+  <p id="status" role="status"></p>
+  <ol id="catches"></ol>
+  <p id="metrics"></p>
+
+  <details id="reply" hidden>
+    <summary>Gemini's reply</summary>
+    <pre id="stream"></pre>
+  </details>
+
+  <details id="settings">
+    <summary>Settings</summary>
+    <label for="apiKey">Gemini API key</label>
+    <input id="apiKey" type="password" autocomplete="off">
+    <label for="model">Model</label>
+    <select id="model"></select>
+    <p class="note">The text you check is sent to Google, so avoid pages with private details. Your key is saved unencrypted in this Chrome profile.</p>
+  </details>
+
+  <script type="module" src="panel.js"></script>
+</body>
+</html>
