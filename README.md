@@ -15,6 +15,16 @@ Open `how-it-works.html` in a browser for an animated walkthrough.
 
 Select text on a page, right-click and choose **What's the catch?** To check the whole page, right-click without selecting anything. You can also paste text into the panel.
 
+### Demo page
+
+`demo/index.html` is a made-up meal-kit company, Larkspoon, with three catches planted in its small print: an automatic renewal at $119 a month, cancelling by phone only, and a $12.99 delivery fee during the free trial. Chrome extensions can't read `file://` pages by default, so serve it locally:
+
+```bash
+cd demo && python3 -m http.server 8765 --bind 127.0.0.1
+```
+
+Then open http://127.0.0.1:8765/ and right-click the page. In real Chrome on 2026-12-18, Gemini 3.5 Flash-Lite found all three catches in 1.5 seconds, for $0.00084.
+
 ## How it works
 
 1. The right-click gives the extension temporary access to that one tab, and it reads the text.
